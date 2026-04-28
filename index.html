@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onblur</title>
+    <script>
+        function PoneMayusculas(){
+          var nombre=document.getElementById("nombre");
+          var nombremay=nombre.value.toLocaleUpperCase();
+            nombre.value=nombremay;
+        }
+    </script>
+</head>
+<body>
+    <form action="procesa.php">
+        <label for="nombre">Nombre:</label>
+         <input onblur="PoneMayusculas()" type="text" name="nombre" id="nombre" >
+        <br>
+        <label for="apellido">Apellidos:</label> 
+        <input type="text" name="apellido" id="apellido">
+        <br>
+        <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
